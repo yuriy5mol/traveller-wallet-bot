@@ -1,0 +1,8 @@
+.env
+travel_wallet.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
